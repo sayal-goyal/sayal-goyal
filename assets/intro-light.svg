@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="180" viewBox="0 0 840 180" role="img" aria-labelledby="title desc">
+<title id="title">I came for the UI. Stayed for the edge cases.</title>
+<desc id="desc">A small diagram connects UI, API and data, with a dotted return path. The happy path, allegedly.</desc>
+<rect x="1" y="1" width="838" height="178" rx="15" fill="#f6f5f2" stroke="#deddd8"/>
+<g font-family="system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif">
+<rect x="28" y="26" width="6" height="6" rx="3" fill="#426b5d"/>
+<text x="44" y="33" font-size="11" font-weight="600" letter-spacing="1.4" fill="#57606a">A LITTLE ENGINEERING HUMOUR</text>
+<text x="28" y="80" font-size="29" font-weight="700" letter-spacing="-0.6" fill="#24292f">I came for the UI.</text>
+<text x="28" y="116" font-size="29" font-weight="700" letter-spacing="-0.6" fill="#24292f">Stayed for the edge cases.</text>
+<text x="29" y="147" font-size="12" fill="#57606a">There is usually more to the story after the click.</text>
+</g>
+<path d="M455 28V152" stroke="#deddd8"/>
+<g stroke="#8b938e" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M566 72H592m-6-6 6 6-6 6M681 72h26m-6-6 6 6-6 6"/>
+<path d="M756 102v11q0 12-12 12H526q-12 0-12-12v-11" stroke-dasharray="4 5"/>
+</g>
+<g font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13" font-weight="600" text-anchor="middle">
+<rect x="482" y="43" width="84" height="58" rx="10" fill="#ffffff" stroke="#deddd8"/>
+<rect x="597" y="43" width="84" height="58" rx="10" fill="#ffffff" stroke="#deddd8"/>
+<rect x="712" y="43" width="88" height="58" rx="10" fill="#e6eeea" stroke="#deddd8"/>
+<text x="524" y="77" fill="#24292f">UI</text>
+<text x="639" y="77" fill="#24292f">API</text>
+<text x="756" y="77" fill="#426b5d">DATA</text>
+<circle cx="639" cy="125" r="3" fill="#426b5d"/>
+<text x="641" y="148" font-size="10.5" font-weight="400" fill="#57606a">// the happy path (allegedly)</text>
+</g>
+</svg>
