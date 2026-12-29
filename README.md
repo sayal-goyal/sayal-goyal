@@ -1,19 +1,19 @@
-<h3 align="left">
-  <a href="https://www.linkedin.com/in/sayal-goyal-08abb0221/"><img align="right" src="assets/contact-linkedin.svg" width="30" height="30" alt="LinkedIn" title="Connect on LinkedIn" /></a>
-  <a href="https://sayal-goyal.vercel.app"><img align="right" src="assets/contact-portfolio.svg" width="30" height="30" alt="Portfolio" title="Visit portfolio" /></a>
-  <a href="mailto:sayalgoyal2003@gmail.com?subject=Hello%20Sayal"><img align="right" src="assets/contact-email.svg" width="30" height="30" alt="Email" title="Send an email" /></a>
-  Hey, I'm Sayal 👋
-</h3>
+<p align="right">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/greeting-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/greeting-light.svg">
+    <img align="left" src="assets/greeting-light.svg" width="266" height="40" alt="Hey, I'm Sayal 👋">
+  </picture>
+  <a href="mailto:sayalgoyal2003@gmail.com?subject=Hello%20Sayal"><img src="assets/contact-email.svg" width="30" height="30" alt="Email" title="Send an email" /></a>&nbsp;<a href="https://sayal-goyal.vercel.app"><img src="assets/contact-portfolio.svg" width="30" height="30" alt="Portfolio" title="Visit portfolio" /></a>&nbsp;<a href="https://www.linkedin.com/in/sayal-goyal-08abb0221/"><img src="assets/contact-linkedin.svg" width="30" height="30" alt="LinkedIn" title="Connect on LinkedIn" /></a>
+</p>
 
 **Software Engineer · Product Engineering · Applied AI**
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/intro-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/intro-light.svg">
-  <img alt="I came for the UI. Stayed for the edge cases. A diagram of UI, API and data: the happy path, allegedly." src="assets/intro-light.svg" width="840">
+  <img alt="A button is never just a button. The interesting part is what happens after the click. A diagram of UI, API and data." src="assets/intro-light.svg" width="840">
 </picture>
-
----
 
 ### A little about me
 
@@ -55,7 +55,5 @@ I’m looking to join a product team that values good engineering, meaningful ow
 **Curiosity is part of my stack.**
 
 Have something interesting to build? [Email me](mailto:sayalgoyal2003@gmail.com?subject=Hello%20Sayal) or [connect on LinkedIn](https://www.linkedin.com/in/sayal-goyal-08abb0221/).
-
-<sub>sayalgoyal2003@gmail.com</sub>
 
 </div>
