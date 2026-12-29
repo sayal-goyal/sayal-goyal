@@ -39,14 +39,6 @@ These days, I'm particularly interested in developer tools, software architectur
   </tr>
 </table>
 
-### 🛠️ Selected work
-
-| Project | A closer look |
-| :--- | :--- |
-| [**Helpdesk**](https://github.com/sayal-goyal/helpdesk) | A full-stack support ticket system with role-based access, shared validation contracts, transactional ticket updates and automated tests. **[Live demo](https://sayal-helpdesk.vercel.app)** · **[API docs](https://sayal-helpdesk-api.vercel.app/api/docs/)** |
-| [**Personal portfolio**](https://sayal-goyal.vercel.app) | A collection of project case studies and the engineering decisions behind them, spanning professional products and independent work. |
-| [**Cataract Detection**](https://github.com/sayal-goyal/Cataract_Detection) | An academic computer vision experiment exploring cataract classification from retinal images using EfficientNet-B0. |
-
 ### 🔍 What keeps me curious
 
 - **Product engineering:** how a real business problem becomes a useful, maintainable piece of software.
