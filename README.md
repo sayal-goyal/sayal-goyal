@@ -1,6 +1,9 @@
-<div align="center">
-
-# Hey, I'm Sayal 👋
+<h3 align="left">
+  <a href="https://www.linkedin.com/in/sayal-goyal-08abb0221/"><img align="right" src="assets/contact-linkedin.svg" width="30" height="30" alt="LinkedIn" title="Connect on LinkedIn" /></a>
+  <a href="https://sayal-goyal.vercel.app"><img align="right" src="assets/contact-portfolio.svg" width="30" height="30" alt="Portfolio" title="Visit portfolio" /></a>
+  <a href="mailto:sayalgoyal2003@gmail.com?subject=Hello%20Sayal"><img align="right" src="assets/contact-email.svg" width="30" height="30" alt="Email" title="Send an email" /></a>
+  Hey, I'm Sayal 👋
+</h3>
 
 **Software Engineer · Product Engineering · Applied AI**
 
@@ -9,14 +12,6 @@
   <source media="(prefers-color-scheme: light)" srcset="assets/intro-light.svg">
   <img alt="I came for the UI. Stayed for the edge cases. A diagram of UI, API and data: the happy path, allegedly." src="assets/intro-light.svg" width="840">
 </picture>
-
-<a href="mailto:sayalgoyal2003@gmail.com?subject=Hello%20Sayal"><img alt="Email me" src="https://img.shields.io/badge/Email%20me-426b5d?style=flat-square&amp;logo=gmail&amp;logoColor=white" /></a>
-&nbsp;
-<a href="https://sayal-goyal.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-24292f?style=flat-square&logo=vercel&logoColor=white" /></a>
-&nbsp;
-<a href="https://www.linkedin.com/in/sayal-goyal-08abb0221/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logoColor=white" /></a>
-
-</div>
 
 ---
 
@@ -55,7 +50,7 @@ I’m looking to join a product team that values good engineering, meaningful ow
 
 ---
 
-<div align="center">
+<div align="left">
 
 **Curiosity is part of my stack.**
 
