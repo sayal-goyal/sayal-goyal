@@ -4,8 +4,14 @@
 
 **Software Engineer · Product Engineering · Applied AI**
 
-*I build software. The edge cases keep me humble.*
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/intro-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/intro-light.svg">
+  <img alt="I came for the UI. Stayed for the edge cases. A diagram of UI, API and data: the happy path, allegedly." src="assets/intro-light.svg" width="840">
+</picture>
 
+<a href="mailto:sayalgoyal2003@gmail.com?subject=Hello%20Sayal"><img alt="Email me" src="https://img.shields.io/badge/Email%20me-426b5d?style=flat-square&amp;logo=gmail&amp;logoColor=white" /></a>
+&nbsp;
 <a href="https://sayal-goyal.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-24292f?style=flat-square&logo=vercel&logoColor=white" /></a>
 &nbsp;
 <a href="https://www.linkedin.com/in/sayal-goyal-08abb0221/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logoColor=white" /></a>
@@ -53,6 +59,8 @@ I’m looking to join a product team that values good engineering, meaningful ow
 
 **Curiosity is part of my stack.**
 
-Have something interesting to build? [Let's talk.](https://www.linkedin.com/in/sayal-goyal-08abb0221/)
+Have something interesting to build? [Email me](mailto:sayalgoyal2003@gmail.com?subject=Hello%20Sayal) or [connect on LinkedIn](https://www.linkedin.com/in/sayal-goyal-08abb0221/).
+
+<sub>sayalgoyal2003@gmail.com</sub>
 
 </div>
